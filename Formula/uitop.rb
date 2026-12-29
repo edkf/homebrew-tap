@@ -6,23 +6,23 @@ class Uitop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/edkf/uitop/releases/download/v1.0.0/uitop-1.0.0-darwin-arm64.tar.gz"
-      sha256 "4947c0218a404479eb792eb4dd8374f12551b3d4df9c8f1a6d0a5f00ea538c6c"
+      url "https://github.com/edkf/uitop/releases/download/v1.1.0/uitop-1.1.0-darwin-arm64.tar.gz"
+      sha256 "ff633a861c4548cc053b63de850377e04b51e6f2083ece6686476fedc09396e6"
     end
     on_intel do
-      url "https://github.com/edkf/uitop/releases/download/v1.0.0/uitop-1.0.0-darwin-x64.tar.gz"
-      sha256 "05a5e61abb9b805ad9aabd84baf1a1241bd3c322a59ea41b0a63a3693c28c626"
+      url "https://github.com/edkf/uitop/releases/download/v1.1.0/uitop-1.1.0-darwin-x64.tar.gz"
+      sha256 "15dc2dae9af6ed89972c7a30cef0d8ab73d8f00010144c76dd870b1c65f5a8a9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/edkf/uitop/releases/download/v1.0.0/uitop-1.0.0-linux-arm64.tar.gz"
-      sha256 "f7a484262488b358d16c8f9bb4dcf46fa4b3d20d437666891dbea9d3022db3db"
+      url "https://github.com/edkf/uitop/releases/download/v1.1.0/uitop-1.1.0-linux-arm64.tar.gz"
+      sha256 "350ec638a8cf148fc061edc0de3fe9d33aad1937f9e2403d429924987f31c298"
     end
     on_intel do
-      url "https://github.com/edkf/uitop/releases/download/v1.0.0/uitop-1.0.0-linux-x64.tar.gz"
-      sha256 "cb13581a2b18c173a0ccbde51f13d800c6585e2c551b7b188de43a6a81f3d9a2"
+      url "https://github.com/edkf/uitop/releases/download/v1.1.0/uitop-1.1.0-linux-x64.tar.gz"
+      sha256 "ae0ae6e61c5a3c954fa69fd6da668327f296d08d6fff8d95ff947856346a35de"
     end
   end
 
